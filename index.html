@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GoalTogether – ตั้งเป้าไปด้วยกัน</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="side">
+  <div class="logo"><div class="logo-ic">🎯</div><h1>GoalTogether</h1><p>ตั้งเป้าไปด้วยกัน ให้ถึงเป้าหมาย! ✨</p></div>
+  <nav>
+    <a href="#top" class="on">🏠 หน้าหลัก</a>
+    <a href="#goals">🎯 เป้าหมายของฉัน</a>
+    <a href="#groups">👥 กลุ่มของฉัน</a>
+    <a href="#stats">📊 สถิติ</a>
+    <a href="#notifs">🔔 การแจ้งเตือน <b id="badge" class="badge"></b></a>
+    <a href="#" id="resetBtn">⚙️ รีเซ็ตข้อมูล</a>
+  </nav>
+  <div class="mascot"><div class="cat">🐱⭐</div><div class="quote">“สู้ไปด้วยกันนะ!<br>ทุกเป้าหมายเป็นไปได้<br>ถ้ามีเพื่อนอยู่ข้างๆ ” ♡</div></div>
+</aside>
+
+<main id="top">
+  <header class="top">
+    <input id="search" type="search" placeholder="🔍  ค้นหาเป้าหมาย หรือกลุ่ม...">
+    <span class="bell">🔔<i id="dot"></i></span><span class="avatar">👩</span>
+  </header>
+
+  <section class="hero">
+    <div><h2>สวัสดีค่ะ! 👋</h2><p>มาสร้างนิสัยดีๆ และไปถึงเป้าหมายด้วยกันนะ!</p></div>
+    <div class="hero-art">⛰️🚩 🙋‍♀️🐱</div>
+    <button class="btn" id="newGoal">ตั้งเป้าหมายใหม่ ＋</button>
+  </section>
+
+  <section class="card" id="goals">
+    <div class="ch"><h3>🎯 เป้าหมายของฉัน</h3></div>
+    <div id="goalList"></div>
+  </section>
+
+  <section class="card" id="groups">
+    <div class="ch"><h3>👥 กลุ่มของฉัน</h3></div>
+    <div class="groups" id="groupList"></div>
+  </section>
+
+  <section class="card" id="stats">
+    <div class="ch"><h3>📊 สถิติของฉัน</h3></div>
+    <div class="stat-wrap"><div class="bars" id="bars"></div>
+      <div class="streak"><div>🏆</div><small>สถิติรวม</small><strong id="streak">0 วัน</strong><span>ติดต่อกันแล้ว!</span></div></div>
+  </section>
+</main>
+
+<aside class="right">
+  <section class="card" id="notifs"><div class="ch"><h3>📣 การแจ้งเตือนล่าสุด</h3><a href="#" id="readAll">อ่านทั้งหมด</a></div><div id="notifList"></div></section>
+  <section class="card"><div class="ch"><h3>📋 งานการบ้านในกลุ่ม</h3></div><div id="hwBox"></div></section>
+  <button class="btn wide" id="newGroup">＋ สร้างกลุ่มใหม่</button>
+</aside>
+
+<dialog id="dlg"><form id="dlgForm" method="dialog"></form></dialog>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
